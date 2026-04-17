@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>증여세 완전 안내 | 원제우세무사사무소</title>
+<style>
+:root{
+  --g1:#1B6B3A;--g2:#27AE60;--g3:#E9F7EF;--g4:#A9DFBF;
+  --b1:#1A5276;--b2:#2471A3;--b3:#D6EAF8;--b4:#85C1E9;
+  --o1:#A04000;--o2:#D35400;--o3:#FEF5EC;--o4:#FAD7A0;
+  --r1:#922B21;--r3:#FDEDEC;--r4:#F5B7B1;
+  --p1:#512E8B;--p3:#F4ECF7;--p4:#D2B4DE;
+  --y1:#7D6608;--y3:#FEFDE7;--y4:#F9E79F;
+  --k1:#1C2833;--k2:#2E4053;--k3:#566573;--k4:#808B96;
+  --s1:#F8F9FA;--s2:#F2F3F4;--s3:#D5D8DC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;font-size:15px;color:var(--k1);background:#f5f7f5;line-height:1.7}
+a{color:var(--g1);text-decoration:none}
+
+/* ── 헤더 ── */
+header{background:var(--g1);color:#fff;padding:0}
+.header-inner{max-width:900px;margin:0 auto;padding:20px 20px 0}
+.logo{font-size:13px;opacity:.8;margin-bottom:6px}
+.header-title{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:4px}
+.header-sub{font-size:14px;opacity:.75;margin-bottom:0;padding-bottom:16px}
+.nav-bar{background:rgba(0,0,0,.18);overflow-x:auto;white-space:nowrap}
+.nav-bar a{display:inline-block;color:rgba(255,255,255,.85);font-size:13px;padding:10px 16px;transition:background .15s}
+.nav-bar a:hover{background:rgba(255,255,255,.15);color:#fff}
+
+/* ── 레이아웃 ── */
+.container{max-width:900px;margin:0 auto;padding:28px 16px 60px}
+
+/* ── 섹션 ── */
+.sec{background:#fff;border-radius:12px;margin-bottom:20px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.sec-head{padding:16px 22px;display:flex;align-items:center;gap:10px}
+.sec-num{background:var(--g1);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.sec-title{font-size:18px;font-weight:700;color:var(--g1)}
+.sec-sub{font-size:13px;color:var(--k3);margin-top:2px}
+.sec-body{padding:0 22px 20px}
+
+/* ── 색상 헤드 변형 ── */
+.head-blue .sec-head{border-bottom:3px solid var(--b2)}
+.head-blue .sec-num{background:var(--b1)}
+.head-blue .sec-title{color:var(--b1)}
+.head-orange .sec-head{border-bottom:3px solid var(--o2)}
+.head-orange .sec-num{background:var(--o2)}
+.head-orange .sec-title{color:var(--o1)}
+.head-red .sec-head{border-bottom:3px solid var(--r1)}
+.head-red .sec-num{background:var(--r1)}
+.head-red .sec-title{color:var(--r1)}
+.head-purple .sec-head{border-bottom:3px solid var(--p1)}
+.head-purple .sec-num{background:var(--p1)}
+.head-purple .sec-title{color:var(--p1)}
+.head-dark .sec-head{border-bottom:3px solid var(--k2)}
+.head-dark .sec-num{background:var(--k2)}
+.head-dark .sec-title{color:var(--k2)}
+.sec-head{border-bottom:3px solid var(--g4)}
+
+/* ── 표 ── */
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th{background:var(--g1);color:#fff;padding:9px 12px;text-align:center;font-weight:600;font-size:13px}
+.head-blue th{background:var(--b1)}
+.head-orange th{background:var(--o2)}
+.head-red th{background:var(--r1)}
+.head-purple th{background:var(--p1)}
+.head-dark th{background:var(--k2)}
+td{padding:9px 12px;border-bottom:1px solid var(--s3);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--s1)}
+.td-label{background:var(--g3)!important;font-weight:600;color:var(--g1);width:160px}
+.head-blue .td-label{background:var(--b3)!important;color:var(--b1)}
+.head-orange .td-label{background:var(--o3)!important;color:var(--o1)}
+.head-red .td-label{background:var(--r3)!important;color:var(--r1)}
+.head-purple .td-label{background:var(--p3)!important;color:var(--p1)}
+td.center,th.center{text-align:center}
+td.right{text-align:right}
+td.bold{font-weight:700}
+td.green{color:var(--g1);font-weight:700}
+td.red{color:var(--r1);font-weight:700}
+td.blue{color:var(--b1);font-weight:700}
+.table-overflow{overflow-x:auto}
+
+/* ── 박스들 ── */
+.info-box{background:var(--g3);border-left:4px solid var(--g2);border-radius:0;padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7}
+.warn-box{background:var(--y3);border-left:4px solid var(--y1);padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7;color:var(--y1)}
+.danger-box{background:var(--r3);border-left:4px solid var(--r1);padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7;color:var(--r1)}
+.tip-box{background:var(--b3);border-left:4px solid var(--b2);padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7;color:var(--b1)}
+.orange-box{background:var(--o3);border-left:4px solid var(--o2);padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7;color:var(--o1)}
+.purple-box{background:var(--p3);border-left:4px solid var(--p1);padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7;color:var(--p1)}
+.box-title{font-weight:700;margin-bottom:6px}
+
+/* ── 공제 카드 ── */
+.deduct-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+.deduct-card{border:1px solid var(--s3);border-radius:10px;padding:14px 10px;text-align:center}
+.deduct-card.g{background:var(--g3);border-color:var(--g4)}
+.deduct-card.b{background:var(--b3);border-color:var(--b4)}
+.deduct-card.s{background:var(--s1);border-color:var(--s3)}
+.deduct-who{font-size:12px;color:var(--k3);margin-bottom:4px}
+.deduct-amt{font-size:22px;font-weight:700;color:var(--g1)}
+.deduct-card.b .deduct-amt{color:var(--b1)}
+.deduct-note{font-size:11px;color:var(--k4);margin-top:4px}
+
+/* ── 플로우 ── */
+.flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:14px 0}
+.flow-box{background:var(--s1);border:1px solid var(--s3);border-radius:8px;padding:10px 14px;text-align:center;font-size:13px;font-weight:600;flex:1;min-width:100px}
+.flow-box.result{background:var(--g3);border-color:var(--g4);color:var(--g1)}
+.flow-box.warn{background:var(--r3);border-color:var(--r4);color:var(--r1)}
+.flow-sub{font-size:11px;font-weight:400;color:var(--k4);display:block;margin-top:3px}
+.flow-arrow{color:var(--s3);font-size:20px;font-weight:700;flex-shrink:0}
+
+/* ── 계산 박스 ── */
+.calc-box{border:1px solid var(--s3);border-radius:10px;overflow:hidden;margin:14px 0}
+.calc-head{background:var(--g1);color:#fff;padding:11px 16px;font-size:14px;font-weight:700}
+.calc-head.blue{background:var(--b1)}
+.calc-head.red{background:var(--r1)}
+.calc-head.orange{background:var(--o2)}
+.calc-body table{margin:0}
+.calc-body td{font-size:14px}
+.calc-foot{background:var(--g2);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.calc-foot.blue{background:var(--b1)}
+.calc-foot.red{background:var(--r1)}
+.calc-foot.orange{background:var(--o2)}
+.calc-foot-label{font-size:14px}
+.calc-foot-val{font-size:20px}
+
+/* ── 2열 카드 ── */
+.card2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.card2-item{border-radius:10px;padding:16px}
+.card2-item.g{background:var(--g3);border:1px solid var(--g4)}
+.card2-item.r{background:var(--r3);border:1px solid var(--r4)}
+.card2-item.b{background:var(--b3);border:1px solid var(--b4)}
+.card2-item.o{background:var(--o3);border:1px solid var(--o4)}
+.card2-item.s{background:var(--s1);border:1px solid var(--s3)}
+.card2-title{font-size:15px;font-weight:700;margin-bottom:10px}
+.card2-item.g .card2-title{color:var(--g1)}
+.card2-item.r .card2-title{color:var(--r1)}
+.card2-item.b .card2-title{color:var(--b1)}
+.card2-item.o .card2-title{color:var(--o1)}
+
+/* ── 서브타이틀 ── */
+.sub-title{font-size:15px;font-weight:700;color:var(--g1);margin:18px 0 8px;display:flex;align-items:center;gap:6px}
+.sub-title::before{content:'◆';font-size:12px}
+.head-blue .sub-title{color:var(--b1)}
+.head-blue .sub-title::before{color:var(--b2)}
+.head-orange .sub-title{color:var(--o1)}
+.head-red .sub-title{color:var(--r1)}
+.head-purple .sub-title{color:var(--p1)}
+
+/* ── QA ── */
+.qa-item{margin-bottom:14px}
+.qa-q{background:var(--b3);border-left:4px solid var(--b2);padding:10px 14px;font-weight:700;color:var(--b1);font-size:14px;border-radius:0 6px 0 0}
+.qa-a{background:#fff;border:1px solid var(--s3);border-top:none;padding:10px 14px;font-size:14px;line-height:1.7;border-radius:0 0 6px 0}
+
+/* ── 본문 텍스트 ── */
+p{margin:8px 0;font-size:14px;line-height:1.7;color:var(--k1)}
+ul,ol{padding-left:20px;margin:8px 0}
+li{margin:4px 0;font-size:14px;line-height:1.7}
+strong{font-weight:700}
+
+/* ── 푸터 ── */
+footer{background:var(--g1);color:rgba(255,255,255,.7);text-align:center;padding:24px 16px;font-size:13px}
+footer strong{color:#fff;display:block;font-size:15px;margin-bottom:6px}
+
+/* ── 면책 ── */
+.disclaimer{background:var(--s1);border:1px solid var(--s3);border-radius:8px;padding:12px 16px;font-size:12px;color:var(--k4);margin-bottom:20px;text-align:center}
+
+/* ── 탭 (주택 사례) ── */
+.tab-buttons{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.tab-btn{padding:8px 18px;border:1.5px solid var(--g4);border-radius:20px;background:#fff;color:var(--g1);font-size:13px;font-weight:600;cursor:pointer;transition:all .15s}
+.tab-btn.active{background:var(--g1);color:#fff;border-color:var(--g1)}
+.tab-panel{display:none}.tab-panel.active{display:block}
+
+/* ── 반응형 ── */
+@media(max-width:600px){
+  .header-title{font-size:22px}
+  .card2{grid-template-columns:1fr}
+  .deduct-grid{grid-template-columns:repeat(2,1fr)}
+  .flow{gap:4px}
+  .flow-box{min-width:80px;padding:8px 8px;font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">원제우세무사사무소</div>
+    <h1 class="header-title">증여세 & 취득세 완전 안내</h1>
+    <p class="header-sub">거주자·비거주자 / 시가산정 / 공제 / 특례 / 취득세 / 자금출처조사까지</p>
+  </div>
+  <nav class="nav-bar">
+    <a href="#s01">증여세란?</a>
+    <a href="#s03">거주자/비거주자</a>
+    <a href="#s04">시가산정</a>
+    <a href="#s05">증여공제</a>
+    <a href="#s06">세율·계산</a>
+    <a href="#s07">계산예시</a>
+    <a href="#s08">창업자금</a>
+    <a href="#s09">가업승계</a>
+    <a href="#s10">취득세</a>
+    <a href="#s11">신고납부</a>
+    <a href="#s15">자금출처</a>
+    <a href="#case">주택사례</a>
+    <a href="#qa">Q&amp;A</a>
+  </nav>
+</header>
+
+<div class="container">
+
+<div class="disclaimer">본 자료는 상담용 참고자료입니다. 실제 세액은 개별 사실관계에 따라 달라질 수 있습니다.</div>
+
+<!-- 01 증여세란? -->
+<div class="sec" id="s01">
+  <div class="sec-head">
+    <span class="sec-num">01</span>
+    <div><div class="sec-title">증여세란?</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="card2">
+      <div class="card2-item g">
+        <div class="card2-title">증여란?</div>
+        <p>돈·집·땅 등을 <strong>대가 없이 주는 것</strong></p>
+        <p>거래 명칭·형식에 관계없이 실질로 판단</p>
+        <br>
+        <div class="card2-title">증여세란?</div>
+        <p>재산을 받은 사람(수증자)이 내는 세금</p>
+      </div>
+      <div class="card2-item s">
+        <p style="font-size:13px;color:var(--k3);margin-bottom:10px">쉬운 예시</p>
+        <p style="text-align:center;font-size:20px;font-weight:700;color:var(--g1)">부모님</p>
+        <p style="text-align:center;color:var(--k3)">↓ 현금 1억원</p>
+        <p style="text-align:center;font-size:20px;font-weight:700;color:var(--g1)">자녀</p>
+        <p style="text-align:center;margin-top:8px;font-weight:700;color:var(--r1)">→ 증여세 신고·납부</p>
+        <p style="text-align:center;margin-top:10px;font-weight:700;color:var(--g2)">받은 사람이 냅니다</p>
+      </div>
+    </div>
+    <div class="warn-box">
+      <div class="box-title">신고 안 하면?</div>
+      가산세 20%(일반 무신고) 또는 40%(부정 무신고) 추가 · 기한 내 신고 시 세금의 3% 공제 혜택 · 나중에 집 살 때 자금 출처 소명 → 증여 신고가 핵심 증거
+    </div>
+    <div class="sub-title">어떤 재산에 증여세가 붙나요?</div>
+    <div class="table-overflow"><table>
+      <tr><th>재산 종류</th><th>예시</th><th>특이사항</th></tr>
+      <tr><td>현금·예금</td><td>통장 이체, 현금 전달</td><td>금융정보분석원(FIU) 파악 가능</td></tr>
+      <tr><td>부동산</td><td>아파트·토지·상가 등기</td><td>취득세도 동시 발생</td></tr>
+      <tr><td>대출금 대납</td><td>자녀 대출을 부모가 상환</td><td>상환금액 전체 증여가액</td></tr>
+      <tr><td>보험금</td><td>납부자≠수령인</td><td>보험료 납부자 → 수령자 증여</td></tr>
+      <tr><td>주식·출자지분</td><td>비상장·상장 주식 이전</td><td>평가 방법 별도 적용</td></tr>
+      <tr><td>고가·저가 양수도</td><td>시가보다 현저히 낮게 팔 때</td><td>차액 3억↑ or 시가 30%↑</td></tr>
+      <tr><td>부동산 무상사용</td><td>부모 땅에 자녀 건물 신축</td><td>연간 이익 1억↑ 과세</td></tr>
+      <tr><td>금전 무상대출</td><td>무이자 또는 저금리 대출</td><td>이익 1천만원↑, 적정이율 4.6%</td></tr>
+    </table></div>
+    <div class="tip-box">비과세: 사회통념상 생활비·교육비·의료비 / 결혼·이사 때 적정 범위 가전·가구 / 명절 용돈·경조사비 통상금액</div>
+  </div>
+</div>
+
+<!-- 03 거주자 vs 비거주자 -->
+<div class="sec head-blue" id="s03">
+  <div class="sec-head">
+    <span class="sec-num">03</span>
+    <div><div class="sec-title">거주자 vs 비거주자 — 세금이 달라집니다</div>
+    <div class="sec-sub">해외에 오래 거주하는 자녀에게 증여할 때 반드시 확인</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th>기준</th><th>비고</th></tr>
+      <tr><td class="td-label bold blue">거주자</td><td>국내에 주소를 두거나 183일 이상 거소를 둔 사람</td><td>주민등록 유지도 거주자로 볼 수 있음</td></tr>
+      <tr><td class="td-label bold red">비거주자</td><td>거주자가 아닌 사람 (주소 없고 183일 미만 체류)</td><td style="color:var(--r1)">유학·해외 취업·이민 등</td></tr>
+    </table></div>
+    <div class="info-box">
+      <div class="box-title">실무 체크포인트</div>
+      · 유학 중이어도 국내 주민등록이 남아 있으면 거주자로 볼 여지 있음<br>
+      · 연간 국내 체류일수 183일 초과 여부가 핵심<br>
+      · 생활근거지(가족, 재산, 직업)가 어디에 있는지 종합 판단<br>
+      · <strong>증여 전 거주자·비거주자 지위를 반드시 확정 → 세액 차이가 수백~수천만원</strong>
+    </div>
+    <div class="sub-title">거주자 vs 비거주자 세금 비교 (부모→자녀, 과세가액 2억)</div>
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th>거주자인 자녀</th><th>비거주자인 자녀</th></tr>
+      <tr><td>증여재산공제</td><td class="green">5천만원 공제 가능</td><td class="red">공제 없음</td></tr>
+      <tr><td>과세표준</td><td>1억 5천만원</td><td>2억원</td></tr>
+      <tr><td>산출세액</td><td>2천만원</td><td>3천만원</td></tr>
+      <tr><td>최종 세액</td><td class="bold">1,940만원</td><td class="red">2,910만원</td></tr>
+      <tr><td>세액 차이</td><td>—</td><td class="red">+970만원 더 납부</td></tr>
+    </table></div>
+    <div class="danger-box">
+      · 비거주자 수증자는 모든 증여공제 적용 안 됨<br>
+      · 수증자가 비거주자이면 <strong>증여자에게 연대납세의무</strong> 발생 (상증법 §4의2)<br>
+      · 절세 방법: 귀국 후(거주자 전환 후) 증여
+    </div>
+  </div>
+</div>
+
+<!-- 04 시가산정 -->
+<div class="sec head-orange" id="s04">
+  <div class="sec-head">
+    <span class="sec-num">04</span>
+    <div><div class="sec-title">부동산 시가 산정 방법</div>
+    <div class="sec-sub">어떤 가액이 시가가 되는지가 세금을 결정합니다</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>순위</th><th>방법</th><th>내용</th><th>언제 적용</th></tr>
+      <tr style="background:var(--g3)"><td class="center bold green">1순위</td><td class="bold green">유사매매사례가액</td><td>평가기간(증여일 전 6개월~후 3개월) 내 동일 단지·유사 면적 매매가</td><td>동일 단지 거래 있으면 무조건</td></tr>
+      <tr><td class="center bold">2순위</td><td>감정평가액</td><td>2개 이상 감정기관 평균 (기준시가 10억↑ 의무)</td><td>유사사례 없고 정밀 평가 원할 때</td></tr>
+      <tr><td class="center bold">3순위</td><td>임대차 환산가액</td><td>임대보증금+(월세×12÷0.12) vs 보충적 평가 중 큰 금액</td><td>전·월세 있는 부동산</td></tr>
+      <tr><td class="center bold">4순위</td><td>보충적 평가(기준시가)</td><td>공동주택가격·개별공시지가·건물기준시가</td><td>위 방법 모두 없을 때</td></tr>
+    </table></div>
+    <div class="orange-box">
+      <div class="box-title">임대차 환산가액 계산법</div>
+      환산가액 = 임대보증금 + (월세 × 12 ÷ 0.12)<br>
+      예: 전세 3억 → 3억 / 보증금 1억 + 월세 100만원 → 1억 + 1억 = 2억원<br>
+      → 보충적 평가액과 비교해서 더 큰 금액을 시가로 적용
+    </div>
+    <div class="info-box">
+      <div class="box-title">절세 포인트: 공시가격 고시 전 증여</div>
+      · 아파트: 매년 4~5월 고시 → <strong>1~3월 증여</strong> 시 이전 연도 낮은 가격 적용<br>
+      · 오피스텔·상업용건물: 매년 12월 고시 → <strong>11월 이전</strong> 증여 유리<br>
+      · 토지(개별공시지가): 매년 5월 고시 → <strong>4월 이전</strong> 증여 유리
+    </div>
+  </div>
+</div>
+
+<!-- 05 증여공제 -->
+<div class="sec" id="s05">
+  <div class="sec-head">
+    <span class="sec-num">05</span>
+    <div><div class="sec-title">증여재산공제 — 이 금액까지는 세금 없음</div>
+    <div class="sec-sub">10년 누계 한도 기준. 수증자(받는 사람) 기준으로 산정</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="deduct-grid">
+      <div class="deduct-card g"><div class="deduct-who">배우자</div><div class="deduct-amt">6억원</div><div class="deduct-note">사실혼 포함</div></div>
+      <div class="deduct-card b"><div class="deduct-who">직계존속→성년 자녀</div><div class="deduct-amt" style="color:var(--b1)">5천만원</div><div class="deduct-note">만 19세 이상</div></div>
+      <div class="deduct-card b"><div class="deduct-who">직계존속→미성년</div><div class="deduct-amt" style="color:var(--b1)">2천만원</div><div class="deduct-note">만 19세 미만</div></div>
+      <div class="deduct-card s"><div class="deduct-who">직계비속→부모</div><div class="deduct-amt" style="color:var(--k2)">5천만원</div><div class="deduct-note">자녀→부모 증여</div></div>
+      <div class="deduct-card s"><div class="deduct-who">기타 친족</div><div class="deduct-amt" style="color:var(--k2)">1천만원</div><div class="deduct-note">사위·며느리·조카</div></div>
+    </div>
+    <div class="info-box">
+      · 10년 합산 기준 — 합계가 한도 이하면 세금 없음<br>
+      · 동일인 기준 — 직계존속이면 배우자 포함 합산 (아버지+어머니 합쳐서 5천만원)<br>
+      · <strong>비거주자 수증자 — 모든 증여공제 적용 불가</strong><br>
+      · 10년 지나면 리셋 — 공제 한도가 새로 시작됨
+    </div>
+    <div class="sub-title">출산·양육 증여공제 (2024년 신설, 상증법 §53의2)</div>
+    <div class="table-overflow"><table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>공제 대상</td><td>자녀의 출생·입양일로부터 <strong>2년 이내</strong> 직계존속으로부터 받은 증여</td></tr>
+      <tr><td>공제 금액</td><td><strong>최대 1억원</strong> (직계존속 합산)</td></tr>
+      <tr><td>기존 공제와 관계</td><td>직계존속 공제(5천만원)와 <strong>별도</strong> → 합산 최대 1억 5천만원</td></tr>
+    </table></div>
+    <div class="sub-title">혼인 증여공제 (2024년 신설, 상증법 §53의2)</div>
+    <div class="table-overflow"><table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>공제 대상</td><td>혼인신고일 <strong>전후 각 2년 이내</strong> 직계존속으로부터 받은 증여</td></tr>
+      <tr><td>공제 금액</td><td><strong>최대 1억원</strong> (직계존속 합산)</td></tr>
+      <tr><td>기존 공제와 관계</td><td>직계존속 공제(5천만원)와 별도 → 합산 최대 1억 5천만원</td></tr>
+      <tr><td>중복 제한</td><td>출산공제와 <strong>중복 불가</strong> — 혼인 or 출산 중 선택 (합산 한도 1억)</td></tr>
+    </table></div>
+    <div class="info-box">혼인·출산 공제 활용: 부모님이 결혼 시 1억 5천만원 증여 → 공제 후 과세표준 0 → <strong>세금 없음</strong></div>
+  </div>
+</div>
+
+<!-- 06 세율 -->
+<div class="sec" id="s06">
+  <div class="sec-head">
+    <span class="sec-num">06</span>
+    <div><div class="sec-title">증여세 세율 및 계산 방법</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="flow">
+      <div class="flow-box">증여재산가액<span class="flow-sub">시가 기준</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box">공제 금액<span class="flow-sub">관계별 한도</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box">과세표준<span class="flow-sub">세금 계산 기준</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box">세율 적용<span class="flow-sub">10%~50%</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box warn">세대생략?<span class="flow-sub">+30%/40%</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box result">납부 세액<span class="flow-sub">신고공제 3%↓</span></div>
+    </div>
+    <div class="table-overflow"><table>
+      <tr><th>과세표준</th><th class="center">세율</th><th class="center">누진공제</th></tr>
+      <tr><td>1억원 이하</td><td class="center bold green">10%</td><td class="center">없음</td></tr>
+      <tr><td>1억 초과 ~ 5억원</td><td class="center bold green">20%</td><td class="center">1천만원</td></tr>
+      <tr><td>5억 초과 ~ 10억원</td><td class="center bold" style="color:var(--o2)">30%</td><td class="center">6천만원</td></tr>
+      <tr><td>10억 초과 ~ 30억원</td><td class="center bold" style="color:var(--o2)">40%</td><td class="center">1억 6천만원</td></tr>
+      <tr><td>30억원 초과</td><td class="center bold red">50%</td><td class="center">4억 6천만원</td></tr>
+    </table></div>
+    <div class="danger-box">
+      <div class="box-title">세대생략 할증 (상증법 §57)</div>
+      조부모 → 손자·손녀처럼 부모를 건너뛰면 산출세액 <strong>30% 추가</strong><br>
+      미성년 손자·손녀 20억 초과 증여 시 <strong>40% 추가</strong><br>
+      예외: 부모가 먼저 사망한 경우
+    </div>
+  </div>
+</div>
+
+<!-- 07 계산 예시 -->
+<div class="sec" id="s07">
+  <div class="sec-head">
+    <span class="sec-num">07</span>
+    <div><div class="sec-title">실제 계산 예시</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="sub-title">예시 1 — 현금 1억원, 부모→성년 자녀</div>
+    <div class="calc-box">
+      <div class="calc-head">부모 → 성년 자녀 | 현금 1억원 | 10년 내 첫 증여</div>
+      <div class="calc-body"><table>
+        <tr><td>받은 금액</td><td class="right">100,000,000원</td></tr>
+        <tr><td>(−) 증여공제 (직계존속→성년)</td><td class="right green">△ 50,000,000원</td></tr>
+        <tr><td>과세표준</td><td class="right">50,000,000원</td></tr>
+        <tr><td>세율 10%</td><td class="right">× 10%</td></tr>
+        <tr><td>산출세액</td><td class="right">5,000,000원</td></tr>
+        <tr><td>(−) 신고세액공제 3%</td><td class="right green">△ 150,000원</td></tr>
+      </table></div>
+      <div class="calc-foot"><span class="calc-foot-label">납부세액</span><span class="calc-foot-val">4,850,000원</span></div>
+    </div>
+
+    <div class="sub-title">예시 2 — 아파트 5억원, 부모→성년 자녀</div>
+    <div class="calc-box">
+      <div class="calc-head">부모 → 성년 자녀 | 아파트 5억 | 10년 내 첫 증여</div>
+      <div class="calc-body"><table>
+        <tr><td>아파트 시가</td><td class="right">500,000,000원</td></tr>
+        <tr><td>(−) 증여공제</td><td class="right green">△ 50,000,000원</td></tr>
+        <tr><td>과세표준</td><td class="right">450,000,000원</td></tr>
+        <tr><td>세율 20% / 누진공제 1천만원</td><td class="right">450,000,000×20%−1천만</td></tr>
+        <tr><td>산출세액</td><td class="right">80,000,000원</td></tr>
+        <tr><td>(−) 신고세액공제 3%</td><td class="right green">△ 2,400,000원</td></tr>
+      </table></div>
+      <div class="calc-foot"><span class="calc-foot-label">납부세액 (증여세만)</span><span class="calc-foot-val">77,600,000원</span></div>
+    </div>
+    <div class="danger-box">취득세 별도! 조정지역 외 4.0% → 5억 × 4% = 2,000만원 / <strong>합산 총 납부액 약 9,760만원</strong></div>
+
+    <div class="sub-title">예시 3 — 결혼공제 활용, 부모→자녀 1억 5천만원</div>
+    <div class="calc-box">
+      <div class="calc-head blue">부모 → 자녀 (혼인신고 후 1년 이내) | 1억 5천만원</div>
+      <div class="calc-body"><table>
+        <tr><td>받은 금액</td><td class="right">150,000,000원</td></tr>
+        <tr><td>(−) 직계존속 공제</td><td class="right green">△ 50,000,000원</td></tr>
+        <tr><td>(−) 혼인 증여공제 (신설)</td><td class="right green">△ 100,000,000원</td></tr>
+        <tr><td>과세표준</td><td class="right bold">0원</td></tr>
+      </table></div>
+      <div class="calc-foot blue"><span class="calc-foot-label">납부세액</span><span class="calc-foot-val">0원 (세금 없음)</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- 08 창업자금 -->
+<div class="sec head-purple" id="s08">
+  <div class="sec-head">
+    <span class="sec-num">08</span>
+    <div><div class="sec-title">창업자금 과세특례 (조특법 §30의5)</div>
+    <div class="sec-sub">60세 이상 부모 → 18세 이상 자녀, 현금 등 증여 시 저율 과세</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>한도</td><td>창업 후 10명↑ 신규 고용: <strong>50억원</strong> / 일반: <strong>30억원</strong></td></tr>
+      <tr><td>공제금액</td><td><strong>5억원</strong> (기존 증여공제와 별도)</td></tr>
+      <tr><td>세율</td><td>과세표준 전체에 <strong>10% 단일세율</strong></td></tr>
+      <tr><td>사후 의무</td><td>증여일로부터 1년 내 창업, 4년 내 자금 전액 창업 목적 사용</td></tr>
+    </table></div>
+    <div class="info-box">30억 증여 시: 일반 증여 약 10.4억 vs 창업자금 특례 2.5억 → <strong>약 7.9억 절세</strong></div>
+    <div class="danger-box">추징 사유: 2년 내 창업 안 한 경우 / 4년 내 전액 미사용 / 창업 후 10년 내 폐·휴업</div>
+  </div>
+</div>
+
+<!-- 09 가업승계 -->
+<div class="sec head-purple" id="s09">
+  <div class="sec-head">
+    <span class="sec-num">09</span>
+    <div><div class="sec-title">가업승계 주식 과세특례 (조특법 §30의6)</div>
+    <div class="sec-sub">중소기업 오너가 자녀에게 가업을 물려줄 때 활용</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>한도</td><td><strong>100억원</strong></td></tr>
+      <tr><td>공제금액</td><td><strong>5억원</strong></td></tr>
+      <tr><td>세율</td><td>과세표준 30억 이하: <strong>10%</strong> / 30억 초과: <strong>20%</strong></td></tr>
+      <tr><td>사후 의무</td><td>5년 내 가업 유지·종사, 주식 처분 금지</td></tr>
+      <tr><td>창업자금과 중복</td><td><strong>중복 불가</strong> — 선택 적용</td></tr>
+    </table></div>
+    <div class="info-box">50억 주식: 일반 증여 약 20.4억 vs 가업승계 특례 약 8~9억 → <strong>수십억 절세 가능</strong></div>
+  </div>
+</div>
+
+<!-- 10 취득세 -->
+<div class="sec head-orange" id="s10">
+  <div class="sec-head">
+    <span class="sec-num">10</span>
+    <div><div class="sec-title">취득세 — 부동산 받을 때 같이 내는 세금</div>
+    <div class="sec-sub">증여세(국세)와 별개의 지방세. 두 가지 모두 납부 의무</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th class="center">취득세율</th><th class="center">농특세</th><th class="center">지방교육세</th><th class="center">합계</th></tr>
+      <tr><td>주택 (조정대상지역)</td><td class="center bold red">12%</td><td class="center">1.0%</td><td class="center">0.4%</td><td class="center bold red">13.4%</td></tr>
+      <tr><td>주택 (비조정지역)</td><td class="center bold" style="color:var(--o2)">3.5%</td><td class="center">0.2%</td><td class="center">0.3%</td><td class="center bold" style="color:var(--o2)">4.0%</td></tr>
+      <tr><td>토지·상가·오피스텔</td><td class="center bold" style="color:var(--o2)">3.5%</td><td class="center">0.2%</td><td class="center">0.3%</td><td class="center bold" style="color:var(--o2)">4.0%</td></tr>
+    </table></div>
+    <div class="danger-box">
+      <div class="box-title">조정지역 주의!</div>
+      · 5억 아파트 조정지역: 취득세만 약 <strong>6,700만원</strong><br>
+      · 조정지역 여부: 국토교통부 rtms.molit.go.kr 확인<br>
+      · 납부 기한: 취득(등기)일로부터 <strong>60일 이내</strong> → 위택스(wetax.go.kr)
+    </div>
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th>증여세</th><th>취득세</th></tr>
+      <tr><td>세금 종류</td><td>국세 (세무서)</td><td>지방세 (시·군·구청)</td></tr>
+      <tr><td>신고 기한</td><td>증여일 속한 달 말일 + 3개월</td><td>취득(등기)일로부터 60일</td></tr>
+      <tr><td>신고 방법</td><td>홈택스 또는 세무서</td><td>위택스 또는 시·군·구청</td></tr>
+      <tr><td>무신고 가산세</td><td>20%~40%</td><td>20%</td></tr>
+    </table></div>
+  </div>
+</div>
+
+<!-- 11 신고납부 -->
+<div class="sec" id="s11">
+  <div class="sec-head">
+    <span class="sec-num">11</span>
+    <div><div class="sec-title">증여세 신고 · 납부 방법</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="card2">
+      <div class="card2-item g">
+        <div class="card2-title">신고 기한</div>
+        <p>증여일 속한 달의 말일부터<br><strong style="font-size:22px;color:var(--g1)">3개월 이내</strong></p>
+        <p style="margin-top:8px;font-size:13px;color:var(--k3)">예: 3월 15일 → 6월 30일까지</p>
+        <ul style="margin-top:10px">
+          <li>홈택스 전자신고</li>
+          <li>관할세무서 방문</li>
+          <li>세무사 대리 신고</li>
+        </ul>
+      </div>
+      <div class="card2-item r">
+        <div class="card2-title">신고 안 하면?</div>
+        <p><strong>일반 무신고</strong>: 산출세액 × 20%</p>
+        <p><strong>부정 무신고</strong>: 산출세액 × 40%</p>
+        <p style="margin-top:10px;color:var(--g1);font-weight:700">기한 내 신고 시 → 세금 3% 공제</p>
+      </div>
+    </div>
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th>조건</th><th>방법</th></tr>
+      <tr><td>분납 (2회)</td><td>납부세액 1천만원 초과</td><td>신고기한 후 2개월 이내 / 이자 없음</td></tr>
+      <tr><td>연부연납 (최대 5년)</td><td>납부세액 2천만원 초과</td><td>납세담보 제공 / 소정 이자 발생</td></tr>
+      <tr><td>가업승계 연부연납</td><td>가업승계 특례 적용</td><td>최대 15년 / 소정 이자 발생</td></tr>
+    </table></div>
+  </div>
+</div>
+
+<!-- 12 서류 -->
+<div class="sec" id="s12">
+  <div class="sec-head">
+    <span class="sec-num">12</span>
+    <div><div class="sec-title">증여세 신고 시 필요 서류</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="sub-title">공통 필수</div>
+    <ul>
+      <li>가족관계증명서 (수증자 기준, 상세) — 주민센터·정부24</li>
+      <li>주민등록등본 (수증자·증여자) — 주민센터·정부24</li>
+      <li>증여세 과세표준 신고 및 자진납부계산서 — 홈택스</li>
+    </ul>
+    <div class="sub-title">부동산 증여</div>
+    <ul>
+      <li>부동산 등기사항전부증명서 / 건축물대장 또는 토지대장</li>
+      <li>증여재산 및 평가명세서 / 유사매매사례 확인 자료</li>
+      <li>임대차계약서 사본 (전·월세 있는 경우)</li>
+      <li>근저당권·전세권 설정확인서 (채무 있는 경우)</li>
+      <li>감정평가서 (감정평가액 적용 시)</li>
+    </ul>
+    <div class="sub-title">특례 적용 시 추가</div>
+    <ul>
+      <li>창업자금 과세특례 신청서 + 사업계획서</li>
+      <li>가업승계 과세특례 신청서 + 가업 확인서류</li>
+      <li>출산·혼인 증여공제 신청서 + 출생신고서·혼인신고서</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 15 자금출처조사 -->
+<div class="sec head-red" id="s15">
+  <div class="sec-head">
+    <span class="sec-num">15</span>
+    <div><div class="sec-title">증여추정 & 자금출처조사 완전 가이드</div>
+    <div class="sec-sub">상증법 §45 / 시행령 §34 / 사무처리규정 §42 (국세청훈령 제2681호, 2025.6.11. 현행)</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="flow">
+      <div class="flow-box">부동산 취득<span class="flow-sub">등기자료 수집</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box">자금출처 분석<span class="flow-sub">NTIS 시스템</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box" style="background:var(--y3);border-color:var(--y4);color:var(--y1)">배제기준 이하?<span class="flow-sub">연령별 한도</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box" style="background:var(--o3);border-color:var(--o4);color:var(--o1)">소명 안내/조사<span class="flow-sub">취득 후 2~3년</span></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-box warn">소명 못하면 과세<span class="flow-sub">증여세+가산세</span></div>
+    </div>
+    <div class="warn-box">
+      ※ 배제기준 이하면 조사 안 함 — 단, 증여 사실이 확인되면 배제기준 이하라도 과세<br>
+      ※ 증여세 부과제척기간: 일반 10년, 부정 무신고 15년 / 부동산: 취득 후 통상 2~3년 내 조사
+    </div>
+
+    <div class="sub-title">현행 증여추정 배제기준 (2025년 6월 기준, 훈령 제2681호)</div>
+    <div class="table-overflow"><table>
+      <tr><th>구분</th><th class="center">주택</th><th class="center">기타재산</th><th class="center">채무상환</th><th class="center">총액한도</th></tr>
+      <tr style="background:var(--s1)"><td>30세 미만</td><td class="center">5천만원</td><td class="center">5천만원</td><td class="center">5천만원</td><td class="center bold">1억원</td></tr>
+      <tr style="background:var(--g3)"><td class="bold green">30세 이상</td><td class="center bold green">1억 5천만원</td><td class="center">5천만원</td><td class="center">5천만원</td><td class="center bold green">2억원</td></tr>
+      <tr style="background:var(--b3)"><td class="bold blue">40세 이상</td><td class="center bold blue">3억원</td><td class="center">1억원</td><td class="center">5천만원</td><td class="center bold blue">4억원</td></tr>
+    </table></div>
+    <div class="tip-box">2022년 개정: 세대주/비세대주 구분 폐지, 연령 3단계로 단순화. 주택 기준 전반 하향 조정.</div>
+
+    <div class="sub-title">배제기준 vs 20% 과세 공식 — 두 단계 구분</div>
+    <div class="danger-box">
+      <strong>▶ 배제기준표 (사무처리규정 §42)</strong>: 자금출처조사 착수 여부 결정<br>
+      배제기준 이하 → 조사 안 함 / 배제기준 초과 → 조사 착수<br><br>
+      <strong>▶ 20% 공식 (시행령 §34)</strong>: 증여추정 과세 여부 결정<br>
+      미소명금액 ≥ Min(취득가액×20%, 2억원) → 미소명 <strong>전액</strong> 증여추정 과세<br>
+      미소명금액 &lt; Min(취득가액×20%, 2억원) → 증여추정 적용 안 함
+    </div>
+    <div class="table-overflow"><table>
+      <tr><th>취득가액</th><th>과세선(Min기준)</th><th>미소명 금액</th><th>결과</th></tr>
+      <tr><td>5억원</td><td>1억원 (5억×20%)</td><td class="red bold">3억원</td><td class="red">3억 > 1억 → 3억 전액 과세</td></tr>
+      <tr><td>5억원</td><td>1억원 (5억×20%)</td><td class="green bold">4천만원</td><td class="green">4천만 &lt; 1억 → 과세 없음</td></tr>
+      <tr><td>10억원</td><td>2억원</td><td class="red bold">3억원</td><td class="red">3억 > 2억 → 3억 전액 과세</td></tr>
+    </table></div>
+    <div class="info-box">
+      <strong>소명 전략</strong>: 5억 취득 시 4억(80%)만 소명해도 됨 — 1억 미소명은 기준선 이하<br>
+      단, 미소명이 기준선을 1원이라도 넘으면 미소명 <strong>전액</strong>이 과세됨 (주의!)
+    </div>
+
+    <div class="sub-title">자금출처 소명 방법</div>
+    <div class="table-overflow"><table>
+      <tr><th>소득 유형</th><th>인정 금액</th><th>필요 서류</th></tr>
+      <tr><td>근로소득</td><td>총급여액 − 원천징수세액 − 카드사용액</td><td>근로소득 원천징수영수증</td></tr>
+      <tr><td>사업소득</td><td>소득금액 − 소득세 상당액</td><td>종합소득세 신고서</td></tr>
+      <tr><td>임대보증금</td><td>보증금·전세금</td><td>임대차계약서</td></tr>
+      <tr><td>금융기관 차입금</td><td>차입금액</td><td>대출확인서(부채증명서)</td></tr>
+      <tr><td>타인 차입금(차용증)</td><td>차입금액 — 사후관리 대상</td><td>금전소비대차계약서+이자지급 통장</td></tr>
+      <tr><td>보유재산 처분액</td><td>처분가액 − 양도소득세</td><td>매매계약서+잔금입금 통장</td></tr>
+    </table></div>
+
+    <div class="sub-title">부모-자녀 금전 거래 — 차용증 인정 요건 4가지</div>
+    <div class="card2">
+      <div class="card2-item r">
+        <div class="card2-title">국세청 기본 입장</div>
+        <p>부모-자녀 간 금전 이동은<br><strong>원칙적으로 증여로 추정</strong></p>
+        <p style="margin-top:8px">입증 실패 → 증여세 + 가산세</p>
+      </div>
+      <div class="card2-item g">
+        <div class="card2-title">차용으로 인정받으려면</div>
+        <ol>
+          <li>금전소비대차계약서 작성 (공증 권장)</li>
+          <li>금융기관 통한 이자 지급 (연 4.6%)</li>
+          <li>원금 상환 (만기 시 계좌이체)</li>
+          <li>통장 내역 보관</li>
+        </ol>
+        <p style="margin-top:8px;font-weight:700;color:var(--g1)">4가지 모두 충족해야 인정</p>
+      </div>
+    </div>
+    <div class="tip-box">
+      이자 계산 예시 (연 4.6%): 1억원 차용 → 연 460만원 (월 약 38만원) / 2억원 → 연 920만원 (월 약 77만원)<br>
+      ※ 이자를 현금으로 지급하면 증빙 불가 — 반드시 계좌이체
+    </div>
+  </div>
+</div>
+
+<!-- 주택 사례 -->
+<div class="sec" id="case">
+  <div class="sec-head">
+    <span class="sec-num" style="background:var(--o2)">CASE</span>
+    <div><div class="sec-title" style="color:var(--o1)">주택 증여세 계산 사례</div>
+    <div class="sec-sub">거주자·비거주자 비교 | 시가 산정 | 부담부증여</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="sub-title" style="color:var(--o1)">사례 가정 조건</div>
+    <div class="table-overflow"><table>
+      <tr><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">증여자</td><td>부모 (국내 거주자)</td><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">수증자</td><td>성년 자녀 (미국 유학 중)</td></tr>
+      <tr><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">공동주택가격</td><td>5억원</td><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">유사매매사례가액</td><td class="bold">6억원 (시가 채택)</td></tr>
+      <tr><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">임대보증금(전세)</td><td>3억원</td><td class="td-label" style="background:var(--o3)!important;color:var(--o1)">대출(근저당)</td><td>1억원</td></tr>
+    </table></div>
+
+    <div class="sub-title" style="color:var(--o1)">시가 산정 → 6억원 확정</div>
+    <div class="table-overflow"><table>
+      <tr><th style="background:var(--o2)">순위</th><th style="background:var(--o2)">방법</th><th style="background:var(--o2)">이 사례</th></tr>
+      <tr style="background:var(--g3)"><td class="center bold green">1순위</td><td>유사매매사례가액</td><td class="bold green">6억원 채택 ✓</td></tr>
+      <tr><td class="center">3순위</td><td>임대차 환산가액</td><td>전세 3억 → 환산 3억 / 보충적 5억 > 3억 → 5억</td></tr>
+      <tr><td class="center">4순위</td><td>공동주택가격</td><td>5억원 (최종 보충적)</td></tr>
+    </table></div>
+
+    <div class="sub-title" style="color:var(--o1)">과세가액 계산 (부담부증여)</div>
+    <div class="calc-box">
+      <div class="calc-head orange">증여재산가액 6억 − 채무인수 4억 = 과세가액 2억</div>
+      <div class="calc-body"><table>
+        <tr><td>증여재산가액 (시가)</td><td class="right">600,000,000원</td></tr>
+        <tr><td>(−) 채무인수액 (전세 3억 + 대출 1억)</td><td class="right" style="color:var(--o2)">△ 400,000,000원</td></tr>
+      </table></div>
+      <div class="calc-foot orange"><span class="calc-foot-label">증여세 과세가액</span><span class="calc-foot-val">200,000,000원</span></div>
+    </div>
+    <div class="danger-box">채무 인수분 4억원은 증여자에게 <strong>양도소득세 과세</strong>. 반드시 양도세 시뮬레이션 병행!</div>
+
+    <div class="sub-title" style="color:var(--o1)">거주자 vs 비거주자 세액 비교 (과세가액 2억)</div>
+    <div class="card2">
+      <div class="card2-item g">
+        <div class="card2-title">거주자인 경우</div>
+        <table style="margin:0">
+          <tr><td style="font-size:13px">과세가액</td><td class="right" style="font-size:13px">2억원</td></tr>
+          <tr><td style="font-size:13px">(−) 직계존속 공제</td><td class="right green" style="font-size:13px">△5천만원</td></tr>
+          <tr><td style="font-size:13px">과세표준</td><td class="right" style="font-size:13px">1.5억원</td></tr>
+          <tr><td style="font-size:13px">산출세액 (20%)</td><td class="right" style="font-size:13px">2천만원</td></tr>
+          <tr><td style="font-size:13px;font-weight:700;color:var(--g1)">납부세액</td><td class="right bold green" style="font-size:15px">1,940만원</td></tr>
+        </table>
+      </div>
+      <div class="card2-item r">
+        <div class="card2-title">비거주자인 경우 (미국 유학)</div>
+        <table style="margin:0">
+          <tr><td style="font-size:13px">과세가액</td><td class="right" style="font-size:13px">2억원</td></tr>
+          <tr><td style="font-size:13px">(−) 증여공제</td><td class="right red" style="font-size:13px">적용 불가</td></tr>
+          <tr><td style="font-size:13px">과세표준</td><td class="right" style="font-size:13px">2억원</td></tr>
+          <tr><td style="font-size:13px">산출세액 (20%)</td><td class="right" style="font-size:13px">3천만원</td></tr>
+          <tr><td style="font-size:13px;font-weight:700;color:var(--r1)">납부세액</td><td class="right bold red" style="font-size:15px">2,910만원</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="danger-box" style="text-align:center;font-size:16px">
+      비거주자가 <strong>970만원 더 납부</strong> — 증여 전 거주자 여부 반드시 확인!
+    </div>
+  </div>
+</div>
+
+<!-- Q&A -->
+<div class="sec head-blue" id="qa">
+  <div class="sec-head">
+    <span class="sec-num">Q&A</span>
+    <div><div class="sec-title">자주 묻는 질문</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="qa-item"><div class="qa-q">Q. 통장으로 돈을 보내면 세무서가 알 수 있나요?</div><div class="qa-a">고액 이체는 금융정보분석원(FIU)을 통해 파악됩니다. 자녀 계좌에 큰돈이 들어오면 자금출처 조사 대상이 될 수 있으므로 미리 신고해 두는 것이 안전합니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 세금이 0원이어도 신고해야 하나요?</div><div class="qa-a">법적으로는 신고 의무가 있습니다. 또한 나중에 부동산 구입 시 자금 출처 소명 자료로 사용할 수 있어 해두는 것이 유리합니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 할아버지가 손자에게 주면 세금이 더 많나요?</div><div class="qa-a">네. 부모를 건너뛰는 세대생략 증여는 산출세액에 30%가 추가됩니다. 단, 부모가 먼저 사망한 경우는 적용되지 않습니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 미국 유학 중인 자녀에게 증여하면 공제를 못 받나요?</div><div class="qa-a">비거주자로 판단되면 증여재산공제가 적용되지 않습니다. 주민등록이 국내에 있거나 183일 이상 체류 사실이 있으면 거주자로 볼 여지가 있어 사실관계 확인이 필요합니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 결혼 앞두고 부모님이 2억을 주려고 하는데 세금은?</div><div class="qa-a">혼인신고 전후 2년 이내라면 직계존속 공제 5천만원 + 혼인 증여공제 1억원 = 1억 5천만원까지 무세금. 나머지 5천만원에 대해 약 485만원 납부하게 됩니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 조정지역 아파트를 자녀에게 주면 취득세가 얼마나 나오나요?</div><div class="qa-a">조정대상지역 주택은 취득세 12% + 농특세 1% + 지방교육세 0.4% = 13.4%입니다. 시가 5억이면 취득세만 약 6,700만원. 증여세와 합산하면 1억원이 넘을 수 있습니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 부모님 대출을 대신 갚아주면 증여세가 붙나요?</div><div class="qa-a">네. 대신 갚아준 금액 전체가 증여금액이 됩니다. 단 10년 내 공제 한도 이하면 세금이 없습니다.</div></div>
+    <div class="qa-item"><div class="qa-q">Q. 5억짜리 집 살 때 자금 출처를 얼마나 소명해야 하나요?</div><div class="qa-a">미소명 금액이 Min(5억×20%=1억, 2억) = 1억원 미만이면 증여추정이 적용되지 않습니다. 즉 4억원(80%)만 소명해도 됩니다. 단 1억원을 초과하면 미소명 전액이 과세됩니다.</div></div>
+  </div>
+</div>
+
+<!-- 절세 전략 -->
+<div class="sec" id="strategy">
+  <div class="sec-head">
+    <span class="sec-num">💡</span>
+    <div><div class="sec-title">절세 전략 요약</div></div>
+  </div>
+  <div class="sec-body">
+    <div class="table-overflow"><table>
+      <tr><th>전략</th><th>내용</th><th>효과</th></tr>
+      <tr><td><strong>10년 단위 분할 증여</strong></td><td>10년마다 공제 한도 리셋</td><td>세율 낮은 구간 반복 활용</td></tr>
+      <tr><td><strong>어릴 때 일찍 시작</strong></td><td>미성년(2천만) → 성년(5천만)</td><td>성인 전 최대 7천만원 무세금</td></tr>
+      <tr><td><strong>공시가격 고시 전 증여</strong></td><td>아파트 4~5월 전 / 토지 5월 전</td><td>낮은 기준시가로 과세가액 절감</td></tr>
+      <tr><td><strong>결혼·출산 공제 활용</strong></td><td>혼인·출산 시 추가 1억 공제</td><td>최대 1억 5천만원 무세금</td></tr>
+      <tr><td><strong>창업·가업승계 특례</strong></td><td>현금 최대 50억, 주식 최대 100억</td><td>일반세율 대비 수억 절세</td></tr>
+      <tr><td><strong>귀국 후 증여</strong></td><td>비거주자 공제 없음 → 귀국 후</td><td>공제 5천만원 × 세율 절세</td></tr>
+      <tr><td><strong>감정평가 활용</strong></td><td>유사사례 없을 때 감정으로 시가 확정</td><td>적법하게 과세가액 낮춤</td></tr>
+      <tr><td><strong>부담부증여 검토</strong></td><td>채무 있는 부동산 — 채무 인수 절감</td><td>단, 증여자 양도세 동시 검토 필수</td></tr>
+    </table></div>
+  </div>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+  <strong>원제우세무사사무소</strong>
+  본 자료는 상담용 참고자료로, 실제 세액은 개별 사실관계에 따라 달라질 수 있습니다.<br>
+  정확한 세무 처리는 담당 세무사와 상담하시기 바랍니다.
+</footer>
+
+</body>
+</html>
